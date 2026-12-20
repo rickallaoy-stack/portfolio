@@ -12,7 +12,7 @@ import {
   Sun,
   Sunset,
 } from "lucide-react";
-import { FEATURED_PROJECTS, OTHER_PROJECTS } from "@/data/portfolio";
+import { BASE_PATH, FEATURED_PROJECTS, OTHER_PROJECTS } from "@/data/portfolio";
 import { StudyBuddyStage } from "./study-buddy-stage";
 
 type AmbienceMode = "day" | "twilight" | "night";
@@ -119,7 +119,7 @@ function TransitAmbiencePreview() {
 
         <div className="absolute bottom-2.5 right-3 flex items-center gap-1.5 rounded-full bg-black/55 px-2.5 py-1 font-mono text-[10px] text-white backdrop-blur-sm">
           <Image
-            src="/images/transitbot-avatar.png"
+            src={`${BASE_PATH}/images/transitbot-avatar.png`}
             alt="TransitBot"
             width={14}
             height={14}

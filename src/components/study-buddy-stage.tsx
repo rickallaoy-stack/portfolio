@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import { Box, ExternalLink, Maximize2, Play, Power } from "lucide-react";
+import { BASE_PATH } from "@/data/portfolio";
 
 interface StudyBuddyStageProps {
   demoUrl: string;
@@ -55,7 +56,7 @@ export function StudyBuddyStage({ demoUrl }: StudyBuddyStageProps) {
 
           <div className="relative flex h-20 w-20 items-center justify-center overflow-hidden border border-[#F26430]/50 bg-black/50 p-1 shadow-2xl">
             <Image
-              src="/images/study-buddy-icon.png"
+              src={`${BASE_PATH}/images/study-buddy-icon.png`}
               alt="Icône Study Buddy 3D"
               width={80}
               height={80}

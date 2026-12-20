@@ -1,3 +1,6 @@
+export const BASE_PATH =
+  process.env.NODE_ENV === "production" ? "/portfolio" : "";
+
 export interface FeaturedProject {
   id: string;
   title: string;
@@ -84,7 +87,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     stack: ["Flutter", "Dart", "Flutter Scene", "GLSL / PBR", "WebGL2", "Riverpod"],
     repoUrl: "https://github.com/rickallaoy-stack/study-buddy-3d",
     demoUrl: "https://rickallaoy-stack.github.io/study-buddy-3d/",
-    icon: "/images/study-buddy-icon.png",
+    icon: `${BASE_PATH}/images/study-buddy-icon.png`,
     accent: "amber",
     interactive3D: true,
   },
@@ -106,7 +109,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     stack: ["Flutter", "Supabase", "MapLibre 3D", "GTFS", "IA Gemini", "Hive"],
     repoUrl: "https://github.com/rickallaoy-stack/transitci",
     demoUrl: "https://transitci.vercel.app",
-    icon: "/images/transitci-logo.png",
+    icon: `${BASE_PATH}/images/transitci-logo.png`,
     accent: "emerald",
   },
   {
@@ -127,7 +130,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
     stack: ["TypeScript", "React 19", "Vite", "Tailwind CSS 4", "PostgreSQL", "Vercel"],
     repoUrl: "https://github.com/rickallaoy-stack/dev-mobile-esatic",
     secondaryUrl: { label: "Site du Club", href: "https://clubinfo-esatic.com" },
-    icon: "/images/esatic-devmobile-icon.svg",
+    icon: `${BASE_PATH}/images/esatic-devmobile-icon.svg`,
     accent: "sky",
   },
 ];
